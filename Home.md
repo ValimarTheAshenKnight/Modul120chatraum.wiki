@@ -1,0 +1,3 @@
+Dies ist ein Projekt welches ich mit zwei meiner Schulkollegen bearbeiten muss.
+
+Uns wurde der Auftrag erteilt die Grafische Benutzeroberfläche für einen Server und einen Client zu erstellen. Unsere Idee war es aus diesen GUIs einen Chatraum zu machen. Das GUI für den Client wurde bereits erstellt. Es beinhaltet ein Textarea in welchem der geschriebene Text angezeigt wird und ein Textfeld mit Button in welchem man den Text schreibt der angezeigt werden soll. Zusätzlich kann man die Farbe des GUIs verändern, die momentan zur Verfügung gestellten Farben sind: Grau, Grün und Pink. sonst wäre noch ein Connect Button vorhanden aber dieser hat momentan keine Funktion.
